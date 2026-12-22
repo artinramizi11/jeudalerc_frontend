@@ -14,7 +14,7 @@ firebase.initializeApp({
 const messaging = firebase.messaging();
 
 messaging.onBackgroundMessage((payload) => {
-    console.log('[firebase-messaging-sw.js] Received background message ', payload);
+  console.log('[firebase-messaging-sw.js] Received background message ', payload);
   self.registration.showNotification(payload.notification?.title || 'Notification Title', {
     body: payload.notification?.body || '',
     icon: '/icons/icon-192x192.png',

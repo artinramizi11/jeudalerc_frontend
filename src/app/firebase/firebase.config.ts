@@ -9,7 +9,7 @@ export const firebaseConfig = {
   appId: '1:631574918669:web:dae51e15d465bc2d624744',
   measurementId: 'G-ZDP4LXRYHG',
 };
+export const vapidKey = 'BCOX_Gd3y1Wo7ys5gU6U4S1k-Cg4iuJOEm7DJh5l9aJTXlJ1tcpley6cEjq6P3rpczbQ76ewA0ADhztNBWMODfs';
 
 export const firebaseApp = initializeApp(firebaseConfig);
 
-export const vapidKey = 'BCOX_Gd3y1Wo7ys5gU6U4S1k-Cg4iuJOEm7DJh5l9aJTXlJ1tcpley6cEjq6P3rpczbQ76ewA0ADhztNBWMODfs';

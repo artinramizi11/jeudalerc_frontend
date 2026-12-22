@@ -1,0 +1,49 @@
+<section class="top">
+  <p class="text-xs font-bold uppercase tracking-[.18em] text-ember">Fresh from our kitchen</p>
+  <h1 class="mt-2 text-4xl">The Jeu de Larc menu</h1>
+  <p class="sub">A few favorites made with good ingredients and plenty of care.</p>
+
+  <label class="sr-only" for="menu-search">Search dishes</label>
+  <input
+    id="menu-search"
+    #menuSearch
+    [value]="query()"
+    (input)="query.set(menuSearch.value)"
+    class="search"
+    type="search"
+    placeholder="Search the menu"
+  />
+
+  <div class="mt-4 flex gap-2 overflow-x-auto py-3">
+    @for (option of categories; track option.id) {
+      <button
+        type="button"
+        class="chip"
+        [class.active]="category() === option.id"
+        [attr.aria-pressed]="category() === option.id"
+        (click)="category.set(option.id)"
+      >
+        {{ option.label }}
+      </button>
+    }
+  </div>
+
+  <div class="mt-1">
+    @for (food of dishes(); track food.name) {
+      <article class="dish">
+        <img [src]="photo(food)" [alt]="food.name" loading="lazy" />
+        <div>
+          <div class="row">
+            <h2 class="text-lg">{{ food.name }}</h2>
+            <span class="price">€{{ food.price.toFixed(2) }}</span>
+          </div>
+          <p>{{ food.desc }}</p>
+        </div>
+      </article>
+    } @empty {
+      <p class="sub py-6">No dishes match. Try another name or category.</p>
+    }
+  </div>
+
+  <p class="mt-6 text-center text-xs text-mute">Ask our team about today's specials and allergens.</p>
+</section>

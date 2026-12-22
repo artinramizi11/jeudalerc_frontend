@@ -1,3 +1,126 @@
-/* You can add global styles to this file, and also import other style files */
-
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Manrope:wght@400;500;700&display=swap');
 @import 'tailwindcss';
+
+@theme {
+  --color-coal: #1b1310;
+  --color-paper: #f3f0ea;
+  --color-ink: #211a17;
+  --color-mute: #776d67;
+  --color-ember: #b8461f;
+  --color-glow: #ffb36b;
+  --color-line: #e2dcd3;
+  --font-sans: Manrope, system-ui, sans-serif;
+  --font-serif: Fraunces, Georgia, serif;
+}
+
+@layer components {
+  .ember button {
+    @apply cursor-pointer;
+  }
+
+  .hero {
+    @apply flex min-h-[27rem] flex-col justify-between rounded-b-[2rem] px-5 pb-7 pt-[calc(1.25rem+env(safe-area-inset-top))] text-white;
+    background:
+      linear-gradient(180deg, rgb(27 19 16 / 55%), rgb(27 19 16 / 10%) 40%, rgb(27 19 16 / 95%)),
+      url('https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=1000') center / cover
+        #1b1310;
+  }
+
+  .pad {
+    @apply px-5;
+  }
+
+  .top {
+    @apply px-5 pb-4 pt-[calc(2rem+env(safe-area-inset-top))];
+  }
+
+  .ember :is(h1, h2, h3) {
+    @apply font-serif leading-tight;
+  }
+
+  .ember h2 {
+    @apply text-4xl;
+  }
+
+  .ember h3 {
+    @apply text-2xl;
+  }
+
+  .sub {
+    @apply mt-1.5 text-mute;
+  }
+
+  .btn {
+    @apply inline-block rounded-xl bg-ember px-6 py-4 font-bold text-white;
+  }
+
+  .wide {
+    @apply w-full;
+  }
+
+  .search {
+    @apply mt-5 block w-full rounded-xl border border-line bg-white p-4;
+  }
+
+  .head {
+    @apply mb-4 mt-8 flex items-baseline justify-between;
+  }
+
+  .chip {
+    @apply whitespace-nowrap rounded-full border border-line px-4 py-2.5 text-sm;
+  }
+
+  .chip.active {
+    @apply border-coal bg-coal text-white;
+  }
+
+  .dish {
+    @apply flex gap-4 border-b border-line py-4;
+  }
+
+  .dish img {
+    @apply h-24 w-24 flex-none rounded-2xl bg-coal object-cover;
+  }
+
+  .dish > div {
+    @apply min-w-0 flex-1;
+  }
+
+  .dish p {
+    @apply mt-1.5 text-sm text-mute;
+  }
+
+  .row {
+    @apply flex justify-between gap-3 font-bold;
+  }
+
+  .price {
+    @apply whitespace-nowrap text-ember;
+  }
+
+  .values {
+    @apply mt-4;
+  }
+
+  .values li {
+    @apply flex justify-between gap-4 border-b border-line py-4;
+  }
+
+  .values span {
+    @apply text-right text-mute;
+  }
+
+  .ember form label {
+    @apply col-span-2 block min-w-0 text-sm font-bold;
+  }
+
+  .ember form label.half {
+    @apply col-span-1;
+  }
+
+  .ember form input,
+  .ember form select,
+  .ember form textarea {
+    @apply mt-1.5 block w-full min-w-0 rounded-xl bg-paper p-3.5 text-base font-normal;
+  }
+}

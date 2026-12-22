@@ -1,0 +1,52 @@
+:host {
+  display: block;
+}
+
+.ember {
+  display: flex;
+  width: 100%;
+  max-width: 32rem;
+  height: 100vh;
+  height: 100dvh;
+  margin-inline: auto;
+  flex-direction: column;
+  overflow: hidden;
+  color: var(--color-ink);
+  background: var(--color-paper);
+  font-family: var(--font-sans);
+  line-height: 1.625;
+}
+
+.page-content {
+  min-height: 0;
+  flex: 1 1 0%;
+  overflow-y: auto;
+  overscroll-behavior-y: contain;
+  padding-bottom: calc(7rem + env(safe-area-inset-bottom));
+  -webkit-overflow-scrolling: touch;
+}
+
+.tab {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+  border-radius: 1rem;
+  padding: 0.5rem 0;
+  color: #a8a29e;
+  font-size: 0.7rem;
+  font-weight: 700;
+}
+
+.tab.active {
+  color: var(--color-glow);
+  background: rgb(255 255 255 / 10%);
+}
+
+.tab svg {
+  width: 1.5rem;
+  height: 1.5rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+}
