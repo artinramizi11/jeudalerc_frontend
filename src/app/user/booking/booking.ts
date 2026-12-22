@@ -1,5 +1,5 @@
 import { Component, computed, inject } from '@angular/core';
-import { DomSanitizer, type SafeResourceUrl } from '@angular/platform-browser';
+import { DomSanitizer } from '@angular/platform-browser';
 import { LanguageService } from '../../services/language.service';
 
 @Component({
