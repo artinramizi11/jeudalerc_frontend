@@ -1,6 +1,7 @@
-import { Component } from '@angular/core';
+import { Component, inject } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { FOODS, type Food } from '../menu/menu-data';
+import { LanguageService } from '../../services/language.service';
 
 @Component({
   imports: [RouterLink],
@@ -9,6 +10,7 @@ import { FOODS, type Food } from '../menu/menu-data';
   templateUrl: './home.html',
 })
 export class Home {
+  readonly i18n = inject(LanguageService);
   readonly popular: Food[] = FOODS.slice(2, 6);
 
   photo(food: Food): string {

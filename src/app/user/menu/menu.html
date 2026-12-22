@@ -1,9 +1,11 @@
 <section class="top">
-  <p class="text-xs font-bold uppercase tracking-[.18em] text-ember">Fresh from our kitchen</p>
-  <h1 class="mt-2 text-4xl">The Jeu de Larc menu</h1>
-  <p class="sub">A few favorites made with good ingredients and plenty of care.</p>
+  <p class="text-xs font-bold uppercase tracking-[.18em] text-ember">
+    {{ i18n.translate('menu.eyebrow') }}
+  </p>
+  <h1 class="mt-2 text-4xl">{{ i18n.translate('menu.title') }}</h1>
+  <p class="sub">{{ i18n.translate('menu.description') }}</p>
 
-  <label class="sr-only" for="menu-search">Search dishes</label>
+  <label class="sr-only" for="menu-search">{{ i18n.translate('menu.search') }}</label>
   <input
     id="menu-search"
     #menuSearch
@@ -11,7 +13,7 @@
     (input)="query.set(menuSearch.value)"
     class="search"
     type="search"
-    placeholder="Search the menu"
+    [placeholder]="i18n.translate('menu.search')"
   />
 
   <div class="mt-4 flex gap-2 overflow-x-auto py-3">
@@ -23,7 +25,7 @@
         [attr.aria-pressed]="category() === option.id"
         (click)="category.set(option.id)"
       >
-        {{ option.label }}
+        {{ i18n.translate(option.labelKey) }}
       </button>
     }
   </div>
@@ -31,19 +33,19 @@
   <div class="mt-1">
     @for (food of dishes(); track food.name) {
       <article class="dish">
-        <img [src]="photo(food)" [alt]="food.name" loading="lazy" />
+        <img [src]="photo(food)" [alt]="i18n.translate(food.nameKey)" loading="lazy" />
         <div>
           <div class="row">
-            <h2 class="text-lg">{{ food.name }}</h2>
-            <span class="price">€{{ food.price.toFixed(2) }}</span>
+            <h2 class="text-lg">{{ i18n.translate(food.nameKey) }}</h2>
+            <span class="price">{{ i18n.formatPrice(food.price) }}</span>
           </div>
-          <p>{{ food.desc }}</p>
+          <p>{{ i18n.translate(food.descriptionKey) }}</p>
         </div>
       </article>
     } @empty {
-      <p class="sub py-6">No dishes match. Try another name or category.</p>
+      <p class="sub py-6">{{ i18n.translate('menu.noResults') }}</p>
     }
   </div>
 
-  <p class="mt-6 text-center text-xs text-mute">Ask our team about today's specials and allergens.</p>
+  <p class="mt-6 text-center text-xs text-mute">{{ i18n.translate('menu.note') }}</p>
 </section>

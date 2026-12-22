@@ -9,6 +9,7 @@ import {
 import { RouterLink, RouterLinkActive, RouterOutlet } from '@angular/router';
 import { PushNotificationService } from './services/push-notification.service';
 import { DevicesApi } from './api/devices.api';
+import { LanguageService } from './services/language.service';
 
 type NotificationStatus = 'CHECKING' | 'ENABLED' | 'DISABLED' | 'BLOCKED' | 'ERROR';
 
@@ -21,6 +22,7 @@ type NotificationStatus = 'CHECKING' | 'ENABLED' | 'DISABLED' | 'BLOCKED' | 'ERR
 export class App implements OnInit {
   private readonly pushService = inject(PushNotificationService);
   private readonly devicesApi = inject(DevicesApi);
+  readonly i18n = inject(LanguageService);
 
   @ViewChild('pageContent') private pageContent?: ElementRef<HTMLElement>;
 
@@ -37,6 +39,10 @@ export class App implements OnInit {
     if (this.pageContent) {
       this.pageContent.nativeElement.scrollTop = 0;
     }
+  }
+
+  toggleLanguage(): void {
+    this.i18n.toggleLanguage();
   }
 
   async checkNotificationStatus() {

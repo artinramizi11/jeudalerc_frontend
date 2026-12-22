@@ -1,5 +1,6 @@
-import { Component } from '@angular/core';
+import { Component, computed, inject } from '@angular/core';
 import { RouterLink } from '@angular/router';
+import { LanguageService } from '../../services/language.service';
 
 @Component({
   imports: [RouterLink],
@@ -7,4 +8,10 @@ import { RouterLink } from '@angular/router';
   styleUrl: './about.css',
   templateUrl: './about.html',
 })
-export class About {}
+export class About {
+  readonly i18n = inject(LanguageService);
+  readonly mapUrl = computed(
+    () =>
+      `https://www.google.com/maps?q=Jeu+de+l%27Arc+-+Restaurant+Italien+Gen%C3%A8ve&output=embed&hl=${this.i18n.language()}`,
+  );
+}

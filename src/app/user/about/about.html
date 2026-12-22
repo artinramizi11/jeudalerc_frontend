@@ -1,36 +1,46 @@
 <section class="top">
-  <p class="text-xs font-bold uppercase tracking-[.18em] text-ember">Our story</p>
-  <h1 class="mt-2 text-4xl">Welcome to Jeu de Larc.</h1>
-  <p class="sub">A place for good food, thoughtful service, and memorable moments.</p>
+  <p class="text-xs font-bold uppercase tracking-[.18em] text-ember">
+    {{ i18n.translate('about.eyebrow') }}
+  </p>
+  <h1 class="mt-2 text-4xl">{{ i18n.translate('about.title') }}</h1>
+  <p class="sub">{{ i18n.translate('about.description') }}</p>
 
   <figure class="relative my-6 overflow-hidden rounded-3xl bg-coal">
     <img
       class="h-72 w-full object-cover"
       src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=900"
-      alt="Warm dining room at Jeu de Larc"
+      [alt]="i18n.translate('about.imageAlt')"
       loading="lazy"
     />
-    <figcaption class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 to-transparent px-6 pb-6 pt-16 text-white">
+    <figcaption
+      class="absolute inset-x-0 bottom-0 bg-linear-to-t from-black/80 to-transparent px-6 pb-6 pt-16 text-white"
+    >
       <span class="block text-xs font-bold uppercase tracking-[.18em]">Jeu de Larc</span>
-      <strong class="mt-1 block font-serif text-2xl">Good food. Warm company.</strong>
+      <strong class="mt-1 block font-serif text-2xl">{{ i18n.translate('about.imageCaption') }}</strong>
     </figcaption>
   </figure>
 
-  <p class="leading-7">
-    Jeu de Larc is a place to share delicious food, thoughtful service, and memorable moments.
-    Whether you're joining us for a quick lunch or a long evening, we're glad you're here.
-  </p>
+  <p class="leading-7">{{ i18n.translate('about.story') }}</p>
 
   <ul class="values">
-    <li><b>Restaurant</b><span>Jeu de Larc</span></li>
-    <li><b>Hospitality</b><span>Warm and attentive</span></li>
-    <li><b>Food</b><span>Freshly prepared</span></li>
-    <li><b>Location</b><span>Lausanne, Switzerland</span></li>
+    <li><b>{{ i18n.translate('about.restaurant') }}</b><span>Jeu de Larc</span></li>
+    <li><b>{{ i18n.translate('about.hospitality') }}</b><span>{{ i18n.translate('about.hospitalityValue') }}</span></li>
+    <li><b>{{ i18n.translate('about.food') }}</b><span>{{ i18n.translate('about.foodValue') }}</span></li>
+    <li><b>{{ i18n.translate('about.location') }}</b><span>{{ i18n.translate('about.locationValue') }}</span></li>
     <li>
-      <b>Website</b>
+      <b>{{ i18n.translate('about.website') }}</b>
       <a href="https://jeudelarc.ch/" target="_blank" rel="noopener noreferrer">jeudelarc.ch ↗</a>
     </li>
   </ul>
 
-  <a routerLink="/booking" class="btn wide mt-6 text-center">Reserve a table</a>
+  <iframe
+    class="mt-6 h-72 w-full rounded-3xl border-0"
+    [src]="mapUrl()"
+    [title]="i18n.translate('about.mapTitle')"
+    loading="lazy"
+    referrerpolicy="no-referrer-when-downgrade"
+    allowfullscreen
+  ></iframe>
+
+  <a routerLink="/booking" class="btn wide mt-6 text-center">{{ i18n.translate('about.booking') }}</a>
 </section>

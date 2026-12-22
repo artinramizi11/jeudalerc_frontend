@@ -1,6 +1,10 @@
+import type { TranslationKey } from '../../i18n/translations';
+
 export type FoodCategory = 'starters' | 'main' | 'desserts' | 'drinks';
 
 export interface Food {
+  nameKey: TranslationKey;
+  descriptionKey: TranslationKey;
   name: string;
   cat: FoodCategory;
   price: number;
@@ -10,6 +14,8 @@ export interface Food {
 
 export const FOODS: Food[] = [
   {
+    nameKey: 'food.burrata.name',
+    descriptionKey: 'food.burrata.description',
     name: 'Burrata Salad',
     cat: 'starters',
     price: 8.5,
@@ -17,6 +23,8 @@ export const FOODS: Food[] = [
     desc: 'Creamy burrata with fresh greens',
   },
   {
+    nameKey: 'food.shrimp.name',
+    descriptionKey: 'food.shrimp.description',
     name: 'Garlic Shrimp',
     cat: 'starters',
     price: 12,
@@ -24,6 +32,8 @@ export const FOODS: Food[] = [
     desc: 'Shrimp cooked in garlic butter',
   },
   {
+    nameKey: 'food.steak.name',
+    descriptionKey: 'food.steak.description',
     name: 'Grilled Steak',
     cat: 'main',
     price: 24,
@@ -31,6 +41,8 @@ export const FOODS: Food[] = [
     desc: 'Grilled to your liking',
   },
   {
+    nameKey: 'food.pasta.name',
+    descriptionKey: 'food.pasta.description',
     name: 'Pasta Alfredo',
     cat: 'main',
     price: 14,
@@ -38,6 +50,8 @@ export const FOODS: Food[] = [
     desc: 'Silky parmesan cream sauce',
   },
   {
+    nameKey: 'food.salmon.name',
+    descriptionKey: 'food.salmon.description',
     name: 'Salmon Plate',
     cat: 'main',
     price: 19,
@@ -45,6 +59,8 @@ export const FOODS: Food[] = [
     desc: 'Seared salmon with greens',
   },
   {
+    nameKey: 'food.cake.name',
+    descriptionKey: 'food.cake.description',
     name: 'Chocolate Cake',
     cat: 'desserts',
     price: 7,
@@ -52,6 +68,8 @@ export const FOODS: Food[] = [
     desc: 'Rich, dark and layered',
   },
   {
+    nameKey: 'food.tiramisu.name',
+    descriptionKey: 'food.tiramisu.description',
     name: 'Tiramisu',
     cat: 'desserts',
     price: 6.5,
@@ -59,6 +77,8 @@ export const FOODS: Food[] = [
     desc: 'Coffee-soaked, with mascarpone',
   },
   {
+    nameKey: 'food.lemonade.name',
+    descriptionKey: 'food.lemonade.description',
     name: 'Fresh Lemonade',
     cat: 'drinks',
     price: 4,
