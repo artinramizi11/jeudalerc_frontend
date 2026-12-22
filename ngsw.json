@@ -1,7 +1,7 @@
 {
   "configVersion": 1,
-  "timestamp": 1797954217585,
-  "index": "/index.html",
+  "timestamp": 1797954345258,
+  "index": "/jeudalerc_frontend/index.html",
   "assetGroups": [
     {
       "name": "app",
@@ -11,16 +11,16 @@
         "ignoreVary": true
       },
       "urls": [
-        "/chunk-BDytSXet.js",
-        "/chunk-Ck9CfQfN.js",
-        "/chunk-Cln3bPWj.js",
-        "/chunk-FjG3OAWS.js",
-        "/chunk-xz8GkWLx.js",
-        "/favicon.ico",
-        "/index.html",
-        "/main-UXXSSLJX.js",
-        "/manifest.webmanifest",
-        "/styles-O3C5GQMX.css"
+        "/jeudalerc_frontend/chunk-BDytSXet.js",
+        "/jeudalerc_frontend/chunk-Ck9CfQfN.js",
+        "/jeudalerc_frontend/chunk-Cln3bPWj.js",
+        "/jeudalerc_frontend/chunk-FjG3OAWS.js",
+        "/jeudalerc_frontend/chunk-xz8GkWLx.js",
+        "/jeudalerc_frontend/favicon.ico",
+        "/jeudalerc_frontend/index.html",
+        "/jeudalerc_frontend/main-UXXSSLJX.js",
+        "/jeudalerc_frontend/manifest.webmanifest",
+        "/jeudalerc_frontend/styles-O3C5GQMX.css"
       ],
       "patterns": []
     },
@@ -32,38 +32,38 @@
         "ignoreVary": true
       },
       "urls": [
-        "/icons/icon-128x128.png",
-        "/icons/icon-144x144.png",
-        "/icons/icon-152x152.png",
-        "/icons/icon-192x192.png",
-        "/icons/icon-384x384.png",
-        "/icons/icon-512x512.png",
-        "/icons/icon-72x72.png",
-        "/icons/icon-96x96.png"
+        "/jeudalerc_frontend/icons/icon-128x128.png",
+        "/jeudalerc_frontend/icons/icon-144x144.png",
+        "/jeudalerc_frontend/icons/icon-152x152.png",
+        "/jeudalerc_frontend/icons/icon-192x192.png",
+        "/jeudalerc_frontend/icons/icon-384x384.png",
+        "/jeudalerc_frontend/icons/icon-512x512.png",
+        "/jeudalerc_frontend/icons/icon-72x72.png",
+        "/jeudalerc_frontend/icons/icon-96x96.png"
       ],
       "patterns": []
     }
   ],
   "dataGroups": [],
   "hashTable": {
-    "/chunk-BDytSXet.js": "90efcec4623394c134aeb43775499c7011ae8bb2",
-    "/chunk-Ck9CfQfN.js": "62501629d65d2b4dc404f9bf31c72fcce6c153ac",
-    "/chunk-Cln3bPWj.js": "27dfa4179acf37873a6c4b293892db1b1e0817ba",
-    "/chunk-FjG3OAWS.js": "d4bf0d545a263425f9b38a6cc3b239a20d36b649",
-    "/chunk-xz8GkWLx.js": "33cb083ff404952c668c6fb285174a495455dae6",
-    "/favicon.ico": "9c39f434fe1261f68c5e3eefdf734630d99c5670",
-    "/icons/icon-128x128.png": "f912963bdc6d5a38d8f1dd0afbaab2ce8d657acb",
-    "/icons/icon-144x144.png": "b155fd5f2fd5d2ea7760721063003c4cd95fd783",
-    "/icons/icon-152x152.png": "eae6e0f0c8afb8aaae339e2a569b43e9238e5e6c",
-    "/icons/icon-192x192.png": "15c4180454633880d98674aa7394656196c91584",
-    "/icons/icon-384x384.png": "94a915751ef6c9282df9aea405ad679230631814",
-    "/icons/icon-512x512.png": "1de182f76f7329dfa8f9fcdd1fdcdd695bea6a99",
-    "/icons/icon-72x72.png": "aa88a6096bd973be7f6d7a5489bfa6bc2463f8c4",
-    "/icons/icon-96x96.png": "7fb8f59c30ce2ff12c700321a0b39e14b3dc8f95",
-    "/index.html": "188b3ea863cdb44c60e2d7008223ba7c68535d17",
-    "/main-UXXSSLJX.js": "9a7172a86c3bb7703194a7f1d47406b20c381aca",
-    "/manifest.webmanifest": "4713c64739ff581e059201e4ce98e3e23d0cfe54",
-    "/styles-O3C5GQMX.css": "6bdcb868437106c6dc87891aa72602c899d15b49"
+    "/jeudalerc_frontend/chunk-BDytSXet.js": "90efcec4623394c134aeb43775499c7011ae8bb2",
+    "/jeudalerc_frontend/chunk-Ck9CfQfN.js": "62501629d65d2b4dc404f9bf31c72fcce6c153ac",
+    "/jeudalerc_frontend/chunk-Cln3bPWj.js": "27dfa4179acf37873a6c4b293892db1b1e0817ba",
+    "/jeudalerc_frontend/chunk-FjG3OAWS.js": "d4bf0d545a263425f9b38a6cc3b239a20d36b649",
+    "/jeudalerc_frontend/chunk-xz8GkWLx.js": "33cb083ff404952c668c6fb285174a495455dae6",
+    "/jeudalerc_frontend/favicon.ico": "9c39f434fe1261f68c5e3eefdf734630d99c5670",
+    "/jeudalerc_frontend/icons/icon-128x128.png": "f912963bdc6d5a38d8f1dd0afbaab2ce8d657acb",
+    "/jeudalerc_frontend/icons/icon-144x144.png": "b155fd5f2fd5d2ea7760721063003c4cd95fd783",
+    "/jeudalerc_frontend/icons/icon-152x152.png": "eae6e0f0c8afb8aaae339e2a569b43e9238e5e6c",
+    "/jeudalerc_frontend/icons/icon-192x192.png": "15c4180454633880d98674aa7394656196c91584",
+    "/jeudalerc_frontend/icons/icon-384x384.png": "94a915751ef6c9282df9aea405ad679230631814",
+    "/jeudalerc_frontend/icons/icon-512x512.png": "1de182f76f7329dfa8f9fcdd1fdcdd695bea6a99",
+    "/jeudalerc_frontend/icons/icon-72x72.png": "aa88a6096bd973be7f6d7a5489bfa6bc2463f8c4",
+    "/jeudalerc_frontend/icons/icon-96x96.png": "7fb8f59c30ce2ff12c700321a0b39e14b3dc8f95",
+    "/jeudalerc_frontend/index.html": "6f48b46203f8d865a397620b556c597e8068ac0a",
+    "/jeudalerc_frontend/main-UXXSSLJX.js": "9a7172a86c3bb7703194a7f1d47406b20c381aca",
+    "/jeudalerc_frontend/manifest.webmanifest": "4713c64739ff581e059201e4ce98e3e23d0cfe54",
+    "/jeudalerc_frontend/styles-O3C5GQMX.css": "6bdcb868437106c6dc87891aa72602c899d15b49"
   },
   "navigationUrls": [
     {
