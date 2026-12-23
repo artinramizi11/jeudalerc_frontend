@@ -77,23 +77,77 @@
 </section>
 
 <section class="pad mt-8">
-  <div class="rounded-3xl bg-white p-5">
+  <div class="rounded-3xl bg-white p-5 sm:p-7">
     <p class="text-xs font-bold uppercase tracking-[.16em] text-ember">
       {{ i18n.translate('home.visit.eyebrow') }}
     </p>
     <h2 class="mt-2">{{ i18n.translate('home.visit.title') }}</h2>
-    <div class="mt-4 grid grid-cols-2 gap-4 text-sm">
+
+    <div class="mt-6 grid gap-8 md:grid-cols-2">
       <div>
-        <span class="block text-xs font-bold uppercase tracking-wider text-mute">
-          {{ i18n.translate('home.visit.find') }}
-        </span>
-        <span class="mt-1 block">{{ i18n.translate('home.visit.city') }}</span>
+        <h3 class="text-xs font-bold uppercase tracking-wider text-mute">
+          {{ i18n.translate('home.visit.contact') }}
+        </h3>
+        <div class="mt-3 space-y-4">
+          <div>
+            <span class="block text-sm font-semibold">{{ i18n.translate('home.visit.address') }}</span>
+            <a
+              class="mt-1 inline-block text-sm text-ember underline underline-offset-4"
+              href="https://www.google.com/maps/search/?api=1&query=Av.+de+Frontenex+5%2C+1207+Gen%C3%A8ve%2C+Switzerland"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              {{ i18n.translate('home.visit.addressLine1') }}<br />
+              {{ i18n.translate('home.visit.addressLine2') }}
+              <span class="sr-only">({{ i18n.translate('home.visit.openMap') }})</span>
+            </a>
+          </div>
+          <div>
+            <span class="block text-sm font-semibold">{{ i18n.translate('home.visit.phone') }}</span>
+            <a class="mt-1 inline-block text-sm text-ember underline underline-offset-4" href="tel:+41227368854">
+              +41 22 736 88 54
+            </a>
+          </div>
+        </div>
       </div>
+
       <div>
-        <span class="block text-xs font-bold uppercase tracking-wider text-mute">
+        <h3 class="text-xs font-bold uppercase tracking-wider text-mute">
           {{ i18n.translate('home.visit.hours') }}
-        </span>
-        <span class="mt-1 block">{{ i18n.translate('home.visit.opening') }}</span>
+        </h3>
+        <dl class="mt-3 divide-y divide-stone-100 text-sm">
+          <div class="flex justify-between gap-4 py-2">
+            <dt class="font-medium">{{ i18n.translate('home.visit.monday') }}</dt>
+            <dd class="text-right">{{ i18n.translate('home.visit.longHours') }}</dd>
+          </div>
+          <div class="flex justify-between gap-4 py-2">
+            <dt class="font-medium">{{ i18n.translate('home.visit.tuesday') }}</dt>
+            <dd class="text-right">{{ i18n.translate('home.visit.longHours') }}</dd>
+          </div>
+          <div class="flex justify-between gap-4 py-2">
+            <dt class="font-medium">{{ i18n.translate('home.visit.wednesday') }}</dt>
+            <dd class="text-right">{{ i18n.translate('home.visit.longHours') }}</dd>
+          </div>
+          <div class="flex justify-between gap-4 py-2">
+            <dt class="font-medium">{{ i18n.translate('home.visit.thursday') }}</dt>
+            <dd class="text-right">{{ i18n.translate('home.visit.lunchHours') }}</dd>
+          </div>
+          <div class="flex justify-between gap-4 py-2">
+            <dt class="font-medium">{{ i18n.translate('home.visit.friday') }}</dt>
+            <dd class="text-right">
+              {{ i18n.translate('home.visit.closed') }}
+              <span class="block text-xs text-mute">{{ i18n.translate('home.visit.holidayHours') }}</span>
+            </dd>
+          </div>
+          <div class="flex justify-between gap-4 py-2">
+            <dt class="font-medium">{{ i18n.translate('home.visit.saturday') }}</dt>
+            <dd class="text-right">{{ i18n.translate('home.visit.eveningHours') }}</dd>
+          </div>
+          <div class="flex justify-between gap-4 py-2">
+            <dt class="font-medium">{{ i18n.translate('home.visit.sunday') }}</dt>
+            <dd class="text-right">{{ i18n.translate('home.visit.eveningHours') }}</dd>
+          </div>
+        </dl>
       </div>
     </div>
   </div>
