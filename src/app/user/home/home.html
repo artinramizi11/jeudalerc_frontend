@@ -28,9 +28,9 @@
     <h1 class="max-w-sm text-5xl">
       {{ i18n.translate('home.hero.titleFirst') }}<br />{{ i18n.translate('home.hero.titleSecond') }}
     </h1>
-    <p class="mt-4 max-w-sm text-sm leading-6 text-white/80">
+    <!-- <p class="mt-4 max-w-sm text-sm leading-6 text-white/80">
       {{ i18n.translate('home.hero.description') }}
-    </p>
+    </p> -->
     <div class="mt-6 flex flex-wrap gap-3">
       <a routerLink="/menu" class="btn">{{ i18n.translate('home.hero.menu') }}</a>
       <a routerLink="/booking" class="rounded-xl border border-white/50 px-5 py-4 font-bold text-white">
@@ -69,7 +69,7 @@
               {{ i18n.formatPrice(food.price) }}
             </span>
           </div>
-          <p class="mt-1 text-xs text-mute">{{ i18n.translate(food.descriptionKey) }}</p>
+          <!-- <p class="mt-1 text-xs text-mute">{{ i18n.translate(food.descriptionKey) }}</p> -->
         </div>
       </article>
     }
