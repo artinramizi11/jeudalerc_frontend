@@ -1,6 +1,6 @@
 {
   "configVersion": 1,
-  "timestamp": 1798018195916,
+  "timestamp": 1798018292789,
   "index": "/jeudalerc_frontend/index.html",
   "assetGroups": [
     {
@@ -21,7 +21,7 @@
         "/jeudalerc_frontend/index.html",
         "/jeudalerc_frontend/main-M6KPGNLD.js",
         "/jeudalerc_frontend/manifest.webmanifest",
-        "/jeudalerc_frontend/styles-KXTW7ICV.css"
+        "/jeudalerc_frontend/styles-B6R72PGJ.css"
       ],
       "patterns": []
     },
@@ -77,11 +77,11 @@
     "/jeudalerc_frontend/images/jeu-de-larc-image-5.jpg": "e9c92989e203977bb5321cdc6a5991d181e6b51b",
     "/jeudalerc_frontend/images/jeu-de-larc-image-6.jpg": "ae826e69a439e7280ee39017fea82cdbfa7b8706",
     "/jeudalerc_frontend/images/logo.jpg": "b21d37dafcc6890a9643509226539136de78a3d4",
-    "/jeudalerc_frontend/index.html": "7b074fc5a2128f97793f2f12cd5b9ba7ca721060",
+    "/jeudalerc_frontend/index.html": "7c999641e01c045f6724880defc7f6f2efe67bb5",
     "/jeudalerc_frontend/main-M6KPGNLD.js": "649c0ab9ea30d35a5c6aeb765ec2bbc1116fe24c",
     "/jeudalerc_frontend/manifest.webmanifest": "4713c64739ff581e059201e4ce98e3e23d0cfe54",
     "/jeudalerc_frontend/media/logo-F55KXSGY.jpg": "b21d37dafcc6890a9643509226539136de78a3d4",
-    "/jeudalerc_frontend/styles-KXTW7ICV.css": "a12d5c39aeae0c487868dd4c86e37d3c339960d8"
+    "/jeudalerc_frontend/styles-B6R72PGJ.css": "e71ec3da86685180231074cdcdb5a802158b00e0"
   },
   "navigationUrls": [
     {
