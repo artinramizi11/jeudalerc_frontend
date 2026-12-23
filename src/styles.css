@@ -1,6 +1,12 @@
 @import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Manrope:wght@400;500;700&display=swap');
 @import 'tailwindcss';
 
+@media (max-width: 639px) {
+  html {
+    font-size: 10px;
+  }
+}
+
 @theme {
   --color-coal: #1b1310;
   --color-paper: #f3f0ea;
@@ -39,11 +45,11 @@
   }
 
   .ember h2 {
-    @apply text-4xl;
+    @apply text-3xl sm:text-4xl;
   }
 
   .ember h3 {
-    @apply text-2xl;
+    @apply text-xl sm:text-2xl;
   }
 
   .sub {
@@ -122,6 +128,14 @@
   .ember form select,
   .ember form textarea {
     @apply mt-1.5 block w-full min-w-0 rounded-xl bg-paper p-3.5 text-base font-normal;
+  }
+
+  @media (max-width: 639px) {
+    .ember form input,
+    .ember form select,
+    .ember form textarea {
+      font-size: 16px;
+    }
   }
 }
 
