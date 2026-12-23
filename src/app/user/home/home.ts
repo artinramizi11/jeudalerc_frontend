@@ -14,6 +14,6 @@ export class Home {
   readonly popular: Food[] = FOODS.slice(2, 6);
 
   photo(food: Food): string {
-    return `https://images.unsplash.com/${food.img}?w=600`;
+    return food.img;
   }
 }

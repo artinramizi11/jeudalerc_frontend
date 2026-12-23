@@ -36,6 +36,6 @@ export class Menu {
   });
 
   photo(food: Food): string {
-    return `https://images.unsplash.com/${food.img}?w=600`;
+    return food.img;
   }
 }

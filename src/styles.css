@@ -22,7 +22,7 @@
     @apply flex min-h-[27rem] flex-col justify-between rounded-b-[2rem] px-5 pb-7 pt-[calc(1.25rem+env(safe-area-inset-top))] text-white;
     background:
       linear-gradient(180deg, rgb(27 19 16 / 55%), rgb(27 19 16 / 10%) 40%, rgb(27 19 16 / 95%)),
-      url('https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=1000') center / cover
+      url('../public/images/logo.jpg') center/cover no-repeat
         #1b1310;
   }
 
