@@ -1,0 +1,87 @@
+<section class="top">
+  <p class="text-xs font-bold uppercase tracking-[.18em] text-ember">
+    {{ i18n.translate('notifications.eyebrow') }}
+  </p>
+  <h1 class="mt-2 text-4xl">{{ i18n.translate('notifications.title') }}</h1>
+  <p class="sub">{{ i18n.translate('notifications.description') }}</p>
+</section>
+
+<section class="pad">
+  @if (inbox.status() === 'ENABLED') {
+    <div class="status-card">
+      <span class="status-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></svg>
+      </span>
+      <p>{{ i18n.translate('notifications.enabled') }}</p>
+    </div>
+  } @else {
+    <div class="status-card">
+      <span class="status-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg>
+      </span>
+      <div>
+        @if (inbox.status() === 'CHECKING') {
+          <p>{{ i18n.translate('notifications.checking') }}</p>
+        } @else if (inbox.status() === 'BLOCKED') {
+          <p>{{ i18n.translate('notifications.blocked') }}</p>
+        } @else if (inbox.status() === 'ERROR') {
+          <p>{{ i18n.translate('notifications.error') }}</p>
+          <button type="button" class="enable-button mt-3" (click)="enableNotifications()">
+            {{ i18n.translate('notifications.enable') }}
+          </button>
+        } @else {
+          <p>{{ i18n.translate('notifications.prompt') }}</p>
+          <button type="button" class="enable-button mt-3" (click)="enableNotifications()">
+            {{ i18n.translate('notifications.enable') }}
+          </button>
+        }
+      </div>
+    </div>
+  }
+
+  <div class="head">
+    <h2 class="text-2xl">{{ i18n.translate('notifications.featured') }}</h2>
+  </div>
+  <div class="notification-list">
+    @for (notification of featuredNotifications; track notification.title) {
+      <article class="notification-card">
+        <div class="notification-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M12 3v2m0 14v2M3 12h2m14 0h2M5.64 5.64l1.42 1.42m9.88 9.88 1.42 1.42m0-12.72-1.42 1.42m-9.88 9.88-1.42 1.42M12 8l1.2 2.8L16 12l-2.8 1.2L12 16l-1.2-2.8L8 12l2.8-1.2z"/></svg>
+        </div>
+        <div class="min-w-0 flex-1">
+          <h3 class="notification-title">{{ i18n.translate(notification.title) }}</h3>
+          <p class="mt-1 text-sm text-mute">{{ i18n.translate(notification.body) }}</p>
+        </div>
+      </article>
+    }
+  </div>
+
+  <div class="head">
+    <h2 class="text-2xl">{{ i18n.translate('notifications.latest') }}</h2>
+  </div>
+
+  <div class="notification-list">
+    @for (notification of inbox.notifications(); track notification.id) {
+      <article class="notification-card">
+        <div class="notification-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg>
+        </div>
+        <div class="min-w-0 flex-1">
+          <h3 class="notification-title">{{ notification.title }}</h3>
+          @if (notification.body) {
+            <p class="mt-1 text-sm text-mute">{{ notification.body }}</p>
+          }
+          <time class="notification-date">{{ formatDate(notification.receivedAt) }}</time>
+        </div>
+      </article>
+    } @empty {
+      <div class="empty-state">
+        <span class="empty-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg>
+        </span>
+        <h3>{{ i18n.translate('notifications.emptyTitle') }}</h3>
+        <p>{{ i18n.translate('notifications.emptyDescription') }}</p>
+      </div>
+    }
+  </div>
+</section>

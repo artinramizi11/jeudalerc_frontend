@@ -1,10 +1,24 @@
 <section class="hero">
-  <div class="flex items-center justify-between gap-3 text-xs font-bold uppercase tracking-[.14em]">
+  <div class="flex flex-wrap items-center justify-between gap-2 text-xs font-bold uppercase tracking-[.14em]">
     <span>{{ i18n.translate('home.hero.brand') }}</span>
-    <span class="rounded-full bg-white/15 px-3 py-1.5 normal-case tracking-normal">
-      <span class="mr-1.5 inline-block h-2 w-2 rounded-full bg-lime-300"></span>
-      {{ i18n.translate('home.openToday') }}
-    </span>
+    <div class="flex items-center gap-2">
+      <button
+        type="button"
+        class="rounded-full border border-white/40 px-2.5 py-1.5 normal-case tracking-normal text-white transition hover:bg-white/15"
+        [attr.aria-label]="i18n.translate('language.switch')"
+        (click)="i18n.toggleLanguage()"
+      >
+        <svg class="mr-1 inline-block h-4 w-4 align-[-.2rem]" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="9"/>
+          <path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/>
+        </svg>
+        {{ i18n.language() === 'fr' ? 'EN' : 'FR' }}
+      </button>
+      <span class="rounded-full bg-white/15 px-3 py-1.5 normal-case tracking-normal">
+        <span class="mr-1.5 inline-block h-2 w-2 rounded-full bg-lime-300"></span>
+        {{ i18n.translate('home.openToday') }}
+      </span>
+    </div>
   </div>
 
   <div>

@@ -18,5 +18,10 @@ export const routes: Routes = [
     path: 'about',
     loadComponent: () => import('./user/about/about').then((module) => module.About),
   },
+  {
+    path: 'notifications',
+    loadComponent: () =>
+      import('./user/notifications/notifications').then((module) => module.Notifications),
+  },
   { path: '**', redirectTo: 'home' },
 ];
