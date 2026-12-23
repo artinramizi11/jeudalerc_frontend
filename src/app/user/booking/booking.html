@@ -1,28 +1,32 @@
-<section class="top">
+<section class="top w-full min-h-screen flex flex-col">
   <p class="text-xs font-bold uppercase tracking-[.18em] text-ember">
     {{ i18n.translate('booking.eyebrow') }}
   </p>
-  <h1 class="mt-2 text-4xl">{{ i18n.translate('booking.title') }}</h1>
-  <p class="sub">{{ i18n.translate('booking.description') }}</p>
 
   <section
-    class="mt-6 overflow-hidden rounded-3xl border border-stone-200 bg-white"
+    class="mt-6 w-full flex-1 overflow-hidden"
     [attr.aria-label]="i18n.translate('booking.aria')"
   >
-    <header class="border-b border-stone-200 px-5 py-4">
-    <h2 class="text-xl">{{ i18n.translate('booking.online') }}</h2>
-    <p class="mt-1 text-sm text-stone-600">{{ i18n.translate('booking.powered') }}</p>
+    <header class="px-5 py-4">
+      <h2 class="text-xl">
+        {{ i18n.translate('booking.online') }}
+      </h2>
+      <p class="mt-1 text-sm text-stone-600">
+        {{ i18n.translate('booking.powered') }}
+      </p>
     </header>
 
     <iframe
-    [src]="widgetUrl()"
-    [title]="i18n.translate('booking.iframeTitle')"
+      [src]="widgetUrl()"
+      [title]="i18n.translate('booking.iframeTitle')"
       class="block w-full border-0"
-      height="650"
+      style="height: calc(100vh - 200px); min-height: 650px"
       scrolling="yes"
       loading="lazy"
     ></iframe>
   </section>
 
-  <p class="mt-5 text-center text-xs text-mute">{{ i18n.translate('booking.note') }}</p>
+  <p class="mt-3 text-center text-xs text-mute">
+    {{ i18n.translate('booking.note') }}
+  </p>
 </section>
