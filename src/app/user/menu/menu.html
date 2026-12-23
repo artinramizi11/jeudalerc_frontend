@@ -30,7 +30,7 @@
     }
   </div>
 
-  <div class="mt-1">
+  <div class="mt-1 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
     @for (food of dishes(); track food.name) {
       <article class="dish">
         <img [src]="photo(food)" [alt]="i18n.translate(food.nameKey)" loading="lazy" />

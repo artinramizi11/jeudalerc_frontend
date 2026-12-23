@@ -7,15 +7,6 @@
     class="mt-6 w-full flex-1 overflow-hidden"
     [attr.aria-label]="i18n.translate('booking.aria')"
   >
-    <header class="px-5 py-4">
-      <h2 class="text-xl">
-        {{ i18n.translate('booking.online') }}
-      </h2>
-      <p class="mt-1 text-sm text-stone-600">
-        {{ i18n.translate('booking.powered') }}
-      </p>
-    </header>
-
     <iframe
       [src]="widgetUrl()"
       [title]="i18n.translate('booking.iframeTitle')"
